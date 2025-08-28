@@ -10,4 +10,4 @@ This wiki to intended to journal the technical aspects of the assignments and re
 
 ## Weekly Journals
 
-- [Week 1](https://github.com/Skirmigle/NET-250-01-Tech-Journal/wiki/Week-1:-Review)
+- [Week 1: Review](https://github.com/Skirmigle/NET-250-01-Tech-Journal/wiki/Week-1:-Review)
