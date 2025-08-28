@@ -4,7 +4,7 @@ This wiki to intended to journal the technical aspects of the assignments and re
 
 ## Nicholas Robertson
 
-- [About](https://github.com/Skirmigle/NET-215-Tech-Journal/wiki/About)
+- [About](https://github.com/Skirmigle/NET-215-01-Tech-Journal/wiki/About)
 - [Linkedin](https://www.linkedin.com/in/nicholas-robertson-826899380/)
 - [Email](mailto:nicholas.robertson@mymail.champlain.edu)
 
