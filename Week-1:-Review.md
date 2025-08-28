@@ -19,6 +19,8 @@ This lab is a test to ensure that there is a proper understanding of how to oper
 
 ## Important concepts and tools:
 
-- `Wireshark`: Wireshark is a software tool used to Scan packets in transit
+- `Wireshark`: Wireshark is a software tool used to Scan packets in transit on a local ethernet or Wi-Fi connection.
 
 ## Important URLs:
+
+- No important URLs
