@@ -6,7 +6,7 @@ This wiki to intended to journal the technical aspects of the assignments and re
 
 - [About](https://github.com/Skirmigle/SYS-255-Tech-Journal/wiki/About)
 - [Linkedin](https://www.linkedin.com/in/nicholas-robertson-826899380/)
-- [email](mailto:nicholas.robertson@mymail.champlain.edu)
+- [Email](mailto:nicholas.robertson@mymail.champlain.edu)
 
 ## Weekly Journals
 
