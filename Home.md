@@ -9,3 +9,5 @@ This wiki to intended to journal the technical aspects of the assignments and re
 - [email](mailto:nicholas.robertson@mymail.champlain.edu)
 
 ## Weekly Journals
+
+- [Week 1](https://github.com/Skirmigle/NET-250-01-Tech-Journal/wiki/Week-1:-Review)
