@@ -12,7 +12,7 @@ This wiki to intended to journal the technical aspects of the assignments and re
 
 - [Week 1: Review](https://github.com/Skirmigle/NET-215-01-Tech-Journal/wiki/Week-1:-Review)
 
-- [Week 2:OSI and THP/IP](https://github.com/Skirmigle/NET-215-01-Tech-Journal/wiki/Week-02:-OSI-and-THP-IP)
+- [Week 2: OSI and THP/IP](https://github.com/Skirmigle/NET-215-01-Tech-Journal/wiki/Week-02:-OSI-and-THP-IP)
 
 - [Week 3:](https://github.com/Skirmigle/NET-215-01-Tech-Journal/wiki/Week-03:)
 
