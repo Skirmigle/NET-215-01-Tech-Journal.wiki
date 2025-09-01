@@ -11,3 +11,29 @@ This wiki to intended to journal the technical aspects of the assignments and re
 ## Weekly Journals
 
 - [Week 1: Review](https://github.com/Skirmigle/NET-215-01-Tech-Journal/wiki/Week-1:-Review)
+
+- [Week 2:OSI and THP/IP](https://github.com/Skirmigle/NET-215-01-Tech-Journal/wiki/Week-02:-OSI-and-THP-IP)
+
+- [Week 3:](https://github.com/Skirmigle/NET-215-01-Tech-Journal/wiki/Week-03:)
+
+- [Week 4:](https://github.com/Skirmigle/NET-215-01-Tech-Journal/wiki/Week-04:)
+
+- [Week 5:](https://github.com/Skirmigle/NET-215-01-Tech-Journal/wiki/Week-05:)
+
+- [Week 6:](https://github.com/Skirmigle/NET-215-01-Tech-Journal/wiki/Week-06:)
+
+- [Week 7:](https://github.com/Skirmigle/NET-215-01-Tech-Journal/wiki/Week-07:)
+
+- [Week 8:](https://github.com/Skirmigle/NET-215-01-Tech-Journal/wiki/Week-08:)
+
+- [Week 9:](https://github.com/Skirmigle/NET-215-01-Tech-Journal/wiki/Week-09:)
+
+- [Week 10:](https://github.com/Skirmigle/NET-215-01-Tech-Journal/wiki/Week-10:)
+
+- [Week 11:](https://github.com/Skirmigle/NET-215-01-Tech-Journal/wiki/Week-11:)
+
+- [Week 12:](https://github.com/Skirmigle/NET-215-01-Tech-Journal/wiki/Week-12:)
+
+- [Week 13:](https://github.com/Skirmigle/NET-215-01-Tech-Journal/wiki/Week-13:)
+
+- [Week 14:](https://github.com/Skirmigle/NET-215-01-Tech-Journal/wiki/Week-14:)
