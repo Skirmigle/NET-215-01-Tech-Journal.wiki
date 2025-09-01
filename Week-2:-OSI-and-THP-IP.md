@@ -16,7 +16,6 @@
 
 ## Important concepts and tools:
 
-- `Wireshark`: Wireshark is a software tool used to Scan packets in transit on a local ethernet or Wi-Fi connection.
 
 ## Important URLs:
 
