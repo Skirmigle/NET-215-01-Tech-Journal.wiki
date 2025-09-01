@@ -11,7 +11,7 @@ This lab revolves around importing and configuring a Kali Linux Virtual Machine.
 This lab is simply a form confirming that I acknowledge the syllabus of the class.
 
 - ### Lab 1-2:
-This lab is a test to ensure that there is a proper understanding of how to operate and interpret the Wireshark Software
+This lab is a test to ensure that there is a proper understanding of how to operate and interpret the Wireshark Software. It involves analyzing a saved Wireshark capture and analyzing the information which can be found.
 
 ## Research References:
 
