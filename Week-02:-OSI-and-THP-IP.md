@@ -19,7 +19,7 @@ This assignment revolved largely around apply information regarding the OSI mode
 
 ## Important concepts and tools:
 
-- Wireshark:
+- Wireshark: Wireshark is a software tool used to Scan packets in transit on a local ethernet or Wi-Fi connection.
 
 ## Important URLs:
 
