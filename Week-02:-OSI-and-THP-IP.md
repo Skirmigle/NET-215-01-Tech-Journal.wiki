@@ -11,7 +11,7 @@ This lab revolved around Wireshark, specifically extrapolating data from a captu
 This lab was similar to lab 2-1 in that wee were looking at Wireshark captures and analyzing their meaning, however, we were using the raw byte data to determine information as opposed to the Wireshark translation.
 
 - ### Assignment 2-1: OSI Reference Model
-
+This assignment revolved largely around apply information regarding the OSI model.
 
 ## Research References:
 
@@ -19,6 +19,7 @@ This lab was similar to lab 2-1 in that wee were looking at Wireshark captures a
 
 ## Important concepts and tools:
 
+- Wireshark:
 
 ## Important URLs:
 
